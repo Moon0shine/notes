@@ -1,0 +1,113 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #352f5b;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-size: 4rem;
+    margin-top: 50px;
+}
+
+/* ✅ فكينا nested الكلاس */
+.glass-card {
+    margin: 20px auto;
+    width: 70vw;
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 
+      0 4px 20px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.5),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 0 15px 5px rgba(255, 255, 255, 0.6);
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.glass-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.8),
+      transparent
+    );
+}
+
+.glass-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.8),
+      transparent,
+      rgba(255, 255, 255, 0.3)
+    );
+}
+
+h2{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+
+form{
+    text-align: center;
+
+}
+input{
+    padding: 10px 20px;
+    border-radius: 6px;
+    width: 35vw;
+    font-size: 21px;
+}
+
+.img{
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding-left: 8px;
+    padding-right: 8px;
+    height: 45px;
+    width: 45px;
+    font-size: 35px;
+}
+button{
+    all:unset
+}
+.delete-btn {
+  all: unset;
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+  color: white;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  color: red;
+  scale: 1.1;
+}
